@@ -5,7 +5,7 @@
 I am a passionate web developer with strong knowledge of **JavaScript and modern frontend technologies**. I enjoy building responsive, user-friendly applications and continuously learning new tools to improve my skills.i have 2 year Experience as angular developer
 
 🚀 **Career Objective**
-I am currently looking for an **entry-level React Developer position** where I can apply my skills, grow as a developer, and contribute to real-world projects.
+I am currently looking for an **entry-level React Developer/ Fresher / Full stack Developer** position where I can apply my skills, grow as a developer, and contribute to real-world projects.
 
   📫 **Connect with me:**
 
@@ -31,6 +31,7 @@ I am currently looking for an **entry-level React Developer position** where I c
 
 * Entry-level **React Developer** opportunities
 * Junior Frontend roles
+* Fresher Full Stack Developer
   
 🎓 **Education**
 
