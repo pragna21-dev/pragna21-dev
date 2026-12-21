@@ -18,10 +18,11 @@ I am currently looking for an **entry-level Full stack Developer** position wher
 
 * HTML5, CSS3, Bootstrap,ngx-bootstrap,Angular Material
 * Tailwind
-* Vibe coding (AI)
+* AI Assisted Development 
 * JavaScript (ES6+)
 * TypeScript
 * MYSQL
+* PHP
 * Linux (Basic Server)
 * Angular
 * React
